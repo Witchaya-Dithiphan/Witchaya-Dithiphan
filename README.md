@@ -16,7 +16,7 @@ I am a Computer Engineering student at KMITL, Thailand, moving into **Data Engin
 
 ## Featured project
 
-### [BTC Data Pipeline](https://github.com/Witchaya-Dithiphan/btc-data-pipeline)
+### [BTC Trading Data Platform](https://github.com/Witchaya-Dithiphan/btc-trading-data-platform)
 
 An hourly data pipeline for Bitcoin price data: Apache Airflow and PostgreSQL in Docker, a star schema data mart in BigQuery with automatic checks, and a dashboard. A separate executor turns its signals into orders on a demo account.
 
