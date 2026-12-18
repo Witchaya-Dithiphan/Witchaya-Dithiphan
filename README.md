@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Witchaya%20Dithiphan&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Poom%20%C2%B7%20Computer%20Engineering%20%40%20KMITL&descAlignY=58" alt="Witchaya Dithiphan, Computer Engineering at KMITL" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Engineer;Building+pipelines+that+survive+failures;Looking+for+a+Data+Engineering+internship" alt="Aspiring Data Engineer, looking for an internship" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Aspiring+Data+Engineer;Building+pipelines+that+survive+failures;Looking+for+a+Data+Engineering+internship" alt="Aspiring Data Engineer, looking for an co-op" />
 
 </div>
 
